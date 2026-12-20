@@ -5,7 +5,7 @@ let device = 'iphone', step = 3;
 function render() {
   devices.forEach(b => b.setAttribute('aria-pressed', b.dataset.device === device));
   steps.forEach((b,i) => b.setAttribute('aria-pressed', i === step));
-  const path = device + (step + 1) + '.png';
+  const path = "free10-" + device + (step + 1) + '.png';
   shot.classList.toggle('pad',device === 'ipad');
   shot.alt = steps[step].firstChild.textContent + ' – ' + steps[step].querySelector('span').textContent;
   shot.src = path;
