@@ -66,13 +66,3 @@ footer b{width:100%}
 .lake{grid-template-rows:100%;width:100%}
 .preview,.tour>*{min-width:0}
 @media(max-width:760px){.lake{max-width:460px}}
-#tarife{margin-top:clamp(60px,8vw,108px);scroll-margin:25px}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:20px}
-.plans article{border-radius:28px;background:#dff1ed;padding:clamp(22px,3vw,42px)}
-.plans article+article{background:#073e47;color:#fffaf0}
-.plans h3{margin:0;font-size:1.35rem}
-.plans b{font:800 clamp(38px,4vw,54px) ui-rounded,system-ui;letter-spacing:-.05em;display:inline-block;margin-right:8px}
-.plans article+article b{color:#ffc15c}
-.plans ul{padding-left:21px;margin-bottom:0}
-.plans li{margin-top:9px}
-.plans+p{font-size:.92rem;color:#375961}
